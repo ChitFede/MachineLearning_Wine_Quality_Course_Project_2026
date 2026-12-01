@@ -1,0 +1,3 @@
+version,rows,test_rows,test_rows_copied_in_train,share_of_test
+with duplicates,1599,320,76,0.2375
+duplicates removed,1359,272,0,0.0

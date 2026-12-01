@@ -1,0 +1,4 @@
+measure,value
+rows,1599
+duplicate rows,240
+rows after dropping duplicates,1359

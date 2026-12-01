@@ -1,0 +1,12 @@
+feature,not_good_mean,good_mean,difference
+fixed acidity,8.2308,8.8201,0.5893
+volatile acidity,0.5488,0.4059,-0.143
+citric acid,0.2566,0.3729,0.1163
+residual sugar,2.4951,2.7038,0.2087
+chlorides,0.09,0.076,-0.014
+free sulfur dioxide,16.194,13.9728,-2.2212
+total sulfur dioxide,48.6217,35.3587,-13.263
+density,0.9968,0.996,-0.0009
+pH,3.3131,3.2886,-0.0245
+sulphates,0.6451,0.7456,0.1005
+alcohol,10.2569,11.5528,1.296

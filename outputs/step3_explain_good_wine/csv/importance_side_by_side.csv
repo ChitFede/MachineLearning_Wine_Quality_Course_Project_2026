@@ -1,0 +1,12 @@
+feature,Logistic Regression,Random Forest
+alcohol,0.1449,0.0904
+sulphates,0.0429,0.067
+volatile acidity,0.0347,0.0296
+chlorides,0.0207,-0.0021
+density,0.0199,0.0113
+total sulfur dioxide,0.0085,0.0063
+residual sugar,0.0081,0.0112
+citric acid,0.0019,-0.0023
+free sulfur dioxide,-0.0006,0.0009
+fixed acidity,-0.0009,-0.0034
+pH,-0.0051,-0.0039

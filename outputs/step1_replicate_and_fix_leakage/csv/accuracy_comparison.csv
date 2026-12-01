@@ -1,0 +1,6 @@
+model,with duplicates,duplicates removed,inflation (points),std with duplicates,std duplicates removed
+Random Forest,0.6872,0.6169,7.0276,0.0217,0.0204
+SVM,0.6197,0.6099,0.9761,0.0159,0.0215
+Decision Tree,0.6153,0.5077,10.7592,0.0263,0.0254
+Logistic Regression,0.5984,0.5967,0.1746,0.0171,0.0265
+KNN,0.5703,0.543,2.7298,0.0229,0.0291

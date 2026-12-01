@@ -1,0 +1,3 @@
+label,wines,share
+good (quality >= 7),217,0.1357
+not good,1382,0.8643

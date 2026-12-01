@@ -1,0 +1,101 @@
+version,split_seed,model,accuracy
+with duplicates,0,KNN,0.5938
+with duplicates,0,Decision Tree,0.6156
+with duplicates,0,Random Forest,0.7094
+with duplicates,0,Logistic Regression,0.6188
+with duplicates,0,SVM,0.6469
+with duplicates,1,KNN,0.5938
+with duplicates,1,Decision Tree,0.6281
+with duplicates,1,Random Forest,0.6875
+with duplicates,1,Logistic Regression,0.5812
+with duplicates,1,SVM,0.6094
+with duplicates,2,KNN,0.5219
+with duplicates,2,Decision Tree,0.5938
+with duplicates,2,Random Forest,0.6594
+with duplicates,2,Logistic Regression,0.5969
+with duplicates,2,SVM,0.6156
+with duplicates,3,KNN,0.5531
+with duplicates,3,Decision Tree,0.6031
+with duplicates,3,Random Forest,0.6562
+with duplicates,3,Logistic Regression,0.5719
+with duplicates,3,SVM,0.6
+with duplicates,4,KNN,0.575
+with duplicates,4,Decision Tree,0.6594
+with duplicates,4,Random Forest,0.7188
+with duplicates,4,Logistic Regression,0.6219
+with duplicates,4,SVM,0.6469
+with duplicates,5,KNN,0.5656
+with duplicates,5,Decision Tree,0.5906
+with duplicates,5,Random Forest,0.6719
+with duplicates,5,Logistic Regression,0.5938
+with duplicates,5,SVM,0.6094
+with duplicates,6,KNN,0.5625
+with duplicates,6,Decision Tree,0.5844
+with duplicates,6,Random Forest,0.6781
+with duplicates,6,Logistic Regression,0.6125
+with duplicates,6,SVM,0.6219
+with duplicates,7,KNN,0.5594
+with duplicates,7,Decision Tree,0.6469
+with duplicates,7,Random Forest,0.6938
+with duplicates,7,Logistic Regression,0.6125
+with duplicates,7,SVM,0.6188
+with duplicates,8,KNN,0.5844
+with duplicates,8,Decision Tree,0.5938
+with duplicates,8,Random Forest,0.6844
+with duplicates,8,Logistic Regression,0.5906
+with duplicates,8,SVM,0.6062
+with duplicates,9,KNN,0.5938
+with duplicates,9,Decision Tree,0.6375
+with duplicates,9,Random Forest,0.7125
+with duplicates,9,Logistic Regression,0.5844
+with duplicates,9,SVM,0.6219
+duplicates removed,0,KNN,0.5772
+duplicates removed,0,Decision Tree,0.5331
+duplicates removed,0,Random Forest,0.6544
+duplicates removed,0,Logistic Regression,0.6324
+duplicates removed,0,SVM,0.6324
+duplicates removed,1,KNN,0.5368
+duplicates removed,1,Decision Tree,0.4816
+duplicates removed,1,Random Forest,0.614
+duplicates removed,1,Logistic Regression,0.5699
+duplicates removed,1,SVM,0.5882
+duplicates removed,2,KNN,0.5294
+duplicates removed,2,Decision Tree,0.5037
+duplicates removed,2,Random Forest,0.5919
+duplicates removed,2,Logistic Regression,0.6176
+duplicates removed,2,SVM,0.5919
+duplicates removed,3,KNN,0.5625
+duplicates removed,3,Decision Tree,0.5037
+duplicates removed,3,Random Forest,0.5846
+duplicates removed,3,Logistic Regression,0.6103
+duplicates removed,3,SVM,0.6213
+duplicates removed,4,KNN,0.5809
+duplicates removed,4,Decision Tree,0.5037
+duplicates removed,4,Random Forest,0.625
+duplicates removed,4,Logistic Regression,0.5956
+duplicates removed,4,SVM,0.6176
+duplicates removed,5,KNN,0.5
+duplicates removed,5,Decision Tree,0.511
+duplicates removed,5,Random Forest,0.6213
+duplicates removed,5,Logistic Regression,0.5662
+duplicates removed,5,SVM,0.5882
+duplicates removed,6,KNN,0.4963
+duplicates removed,6,Decision Tree,0.4779
+duplicates removed,6,Random Forest,0.6029
+duplicates removed,6,Logistic Regression,0.5956
+duplicates removed,6,SVM,0.6066
+duplicates removed,7,KNN,0.5588
+duplicates removed,7,Decision Tree,0.4853
+duplicates removed,7,Random Forest,0.636
+duplicates removed,7,Logistic Regression,0.6213
+duplicates removed,7,SVM,0.636
+duplicates removed,8,KNN,0.5515
+duplicates removed,8,Decision Tree,0.5147
+duplicates removed,8,Random Forest,0.6176
+duplicates removed,8,Logistic Regression,0.5515
+duplicates removed,8,SVM,0.5809
+duplicates removed,9,KNN,0.5368
+duplicates removed,9,Decision Tree,0.5625
+duplicates removed,9,Random Forest,0.6213
+duplicates removed,9,Logistic Regression,0.6066
+duplicates removed,9,SVM,0.636

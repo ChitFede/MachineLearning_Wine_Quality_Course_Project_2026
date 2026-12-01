@@ -1,0 +1,23 @@
+model,feature,auc_drop_mean,auc_drop_std
+Logistic Regression,fixed acidity,-0.0009,0.008
+Logistic Regression,volatile acidity,0.0347,0.0146
+Logistic Regression,citric acid,0.0019,0.0015
+Logistic Regression,residual sugar,0.0081,0.0028
+Logistic Regression,chlorides,0.0207,0.015
+Logistic Regression,free sulfur dioxide,-0.0006,0.0012
+Logistic Regression,total sulfur dioxide,0.0085,0.0078
+Logistic Regression,density,0.0199,0.0055
+Logistic Regression,pH,-0.0051,0.0028
+Logistic Regression,sulphates,0.0429,0.0125
+Logistic Regression,alcohol,0.1449,0.0183
+Random Forest,fixed acidity,-0.0034,0.0074
+Random Forest,volatile acidity,0.0296,0.0106
+Random Forest,citric acid,-0.0023,0.0075
+Random Forest,residual sugar,0.0112,0.0042
+Random Forest,chlorides,-0.0021,0.0066
+Random Forest,free sulfur dioxide,0.0009,0.006
+Random Forest,total sulfur dioxide,0.0063,0.0104
+Random Forest,density,0.0113,0.007
+Random Forest,pH,-0.0039,0.0047
+Random Forest,sulphates,0.067,0.0208
+Random Forest,alcohol,0.0904,0.0168

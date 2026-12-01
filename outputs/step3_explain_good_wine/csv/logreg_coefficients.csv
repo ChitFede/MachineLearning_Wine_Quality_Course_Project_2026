@@ -1,0 +1,12 @@
+feature,coefficient_per_1_std,odds_multiplier_per_1_std,direction
+alcohol,0.9,2.46,raises chance of good
+volatile acidity,-0.593,0.553,lowers chance of good
+sulphates,0.541,1.718,raises chance of good
+fixed acidity,0.38,1.462,raises chance of good
+chlorides,-0.378,0.685,lowers chance of good
+total sulfur dioxide,-0.337,0.714,lowers chance of good
+density,-0.3,0.741,lowers chance of good
+residual sugar,0.195,1.216,raises chance of good
+pH,-0.134,0.875,lowers chance of good
+free sulfur dioxide,-0.051,0.95,lowers chance of good
+citric acid,-0.047,0.954,lowers chance of good

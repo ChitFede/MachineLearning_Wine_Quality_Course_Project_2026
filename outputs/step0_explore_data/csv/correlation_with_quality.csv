@@ -1,0 +1,12 @@
+feature,correlation_with_quality
+alcohol,0.476
+volatile acidity,-0.391
+sulphates,0.251
+citric acid,0.226
+total sulfur dioxide,-0.185
+density,-0.175
+chlorides,-0.129
+fixed acidity,0.124
+pH,-0.058
+free sulfur dioxide,-0.051
+residual sugar,0.014
